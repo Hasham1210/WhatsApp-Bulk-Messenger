@@ -1,0 +1,22 @@
+# ════════════════════════════════════════════════════
+#  WhatsApp Bulk Messenger Pro — Python Dependencies
+#  Install with:  pip install -r requirements.txt
+# ════════════════════════════════════════════════════
+
+# ── GUI Framework ────────────────────────────────────
+customtkinter     # Modern, dark-mode capable GUI widgets
+
+# ── Image handling (required by CustomTkinter) ───────
+Pillow
+
+# ── Data Processing ──────────────────────────────────
+pandas                # Fast DataFrame operations for large files
+openpyxl              # Engine for reading .xlsx files
+xlrd                  # Engine for reading legacy .xls files
+
+# ── WhatsApp Web Automation ──────────────────────────
+selenium             # Browser automation framework
+webdriver-manager     # Auto-downloads the correct ChromeDriver
+
+# ── Build Tool ───────────────────────────────────────
+pyinstaller           # Compiles the app into a standalone .exe

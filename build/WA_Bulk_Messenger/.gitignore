@@ -1,0 +1,13 @@
+# Environments
+venv/
+__pycache__/
+
+# Compiled Output
+build/
+dist/
+*.spec
+
+# Personal Data & Sessions
+chrome_profile/
+*.xlsx
+*.csv
