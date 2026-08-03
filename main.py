@@ -27,8 +27,8 @@ from ui.main_window import MainWindow
 # ── Entry Point ───────────────────────────────────────────────────────────────
 def main() -> None:
     """Configure CustomTkinter and launch the application."""
-    ctk.set_appearance_mode("Dark")       # Options: "Dark" | "Light" | "System"
-    ctk.set_default_color_theme("blue")   # Options: "blue" | "dark-blue" | "green"
+    ctk.set_appearance_mode("Light")       # Options: "Dark" | "Light" | "System"
+    ctk.set_default_color_theme("dark-blue")   # Options: "blue" | "dark-blue" | "green"
 
     app = MainWindow()
     app.mainloop()
